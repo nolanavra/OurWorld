@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BuildingBase">
+    <defName>EarthGIS_FireHydrant</defName>
+    <label>fire hydrant</label>
+    <description>A weathered fire hydrant.</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>Things/EarthGIS/FireHydrant</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Standable</passability>
+    <rotatable>false</rotatable>
+    <building><isInert>true</isInert></building>
+    <statBases><MaxHitPoints>75</MaxHitPoints><Flammability>0</Flammability></statBases>
+  </ThingDef>
+</Defs>

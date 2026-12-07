@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<osm version="0.6" generator="Earth GIS synthetic fixture">
+  <bounds minlat="39.9" minlon="-83.1" maxlat="40.1" maxlon="-82.9"/>
+  <node id="1" lat="40.00012" lon="-83.00018"/>
+  <node id="2" lat="40.00012" lon="-82.99982"/>
+  <node id="3" lat="40.00042" lon="-82.99982"/>
+  <node id="4" lat="40.00042" lon="-83.00018"/>
+  <node id="5" lat="40.00021" lon="-83.00006"/>
+  <node id="6" lat="40.00021" lon="-82.99994"/>
+  <node id="7" lat="40.00033" lon="-82.99994"/>
+  <node id="8" lat="40.00033" lon="-83.00006"/>
+  <node id="9" lat="39.99990" lon="-83.00400"/>
+  <node id="10" lat="39.99990" lon="-82.99600"/>
+  <node id="11" lat="39.99962" lon="-83.00400"/>
+  <node id="12" lat="39.99962" lon="-82.99600"/>
+  <node id="13" lat="39.99962" lon="-83.00021"><tag k="power" v="pole"/></node>
+  <way id="20"><nd ref="1"/><nd ref="2"/><nd ref="3"/><nd ref="4"/><nd ref="1"/></way>
+  <way id="21"><nd ref="5"/><nd ref="6"/><nd ref="7"/><nd ref="8"/><nd ref="5"/></way>
+  <way id="22"><nd ref="9"/><nd ref="10"/><tag k="highway" v="primary"/></way>
+  <way id="23"><nd ref="11"/><nd ref="13"/><nd ref="12"/><tag k="power" v="line"/></way>
+  <relation id="30">
+    <member type="way" ref="20" role="outer"/><member type="way" ref="21" role="inner"/>
+    <tag k="type" v="multipolygon"/><tag k="building" v="yes"/>
+  </relation>
+</osm>

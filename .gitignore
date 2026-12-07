@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+[Bb]in/
+[Oo]bj/
+EarthGIS/Assemblies/
+EarthGIS/Packs/
+EarthGIS/Data/Elevation/
+EarthGIS/Data/Hydro/
+EarthGIS/Data/land-cover.zip
+EarthGIS/About/PublishedFileId.txt
+Assets.zip*
+*.osm.pbf
+*.rws

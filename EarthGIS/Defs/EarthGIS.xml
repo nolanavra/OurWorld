@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <WorldGenStepDef>
+    <defName>EarthGIS_Surface</defName>
+    <order>140</order>
+    <worldGenStep Class="EarthGIS.SurfaceStep"/>
+  </WorldGenStepDef>
+  <WorldGenStepDef>
+    <defName>EarthGIS_Roads</defName>
+    <order>610</order>
+    <worldGenStep Class="EarthGIS.RoadStep"/>
+  </WorldGenStepDef>
+  <GenStepDef>
+    <defName>EarthGIS_Elevation</defName>
+    <order>190</order>
+    <genStep Class="EarthGIS.ElevationStep"/>
+  </GenStepDef>
+  <WorldGenStepDef>
+    <defName>EarthGIS_AtlasNames</defName>
+    <order>1100</order>
+    <worldGenStep Class="EarthGIS.AtlasNamesStep"/>
+  </WorldGenStepDef>
+  <GenStepDef>
+    <defName>EarthGIS_Colony</defName>
+    <order>810</order>
+    <genStep Class="EarthGIS.ColonyStep"/>
+  </GenStepDef>
+  <GenStepDef>
+    <defName>EarthGIS_Interiors</defName>
+    <order>820</order>
+    <genStep Class="EarthGIS.InteriorStep"/>
+  </GenStepDef>
+  <GenStepDef>
+    <defName>EarthGIS_Garrison</defName>
+    <order>830</order>
+    <genStep Class="EarthGIS.FactionGarrisonStep"/>
+  </GenStepDef>
+  <GenStepDef>
+    <defName>EarthGIS_StreetDetails</defName>
+    <order>825</order>
+    <genStep Class="EarthGIS.StreetDetailStep"/>
+  </GenStepDef>
+  <ThingDef ParentName="BuildingBase">
+    <defName>EarthGIS_UtilityPole</defName>
+    <label>utility pole</label>
+    <description>A remnant of an overhead utility network.</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Furniture/Column</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.5,1.25)</drawSize>
+      <color>(0.68,0.59,0.48)</color>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Standable</passability>
+    <rotatable>false</rotatable>
+    <statBases><MaxHitPoints>70</MaxHitPoints><Flammability>0.6</Flammability></statBases>
+    <building><isInert>true</isInert></building>
+  </ThingDef>
+</Defs>

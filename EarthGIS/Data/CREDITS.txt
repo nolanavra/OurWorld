@@ -1,0 +1,28 @@
+Global land, lakes, geographic labels and major highways from Natural Earth, public domain.
+https://www.naturalearthdata.com/about/terms-of-use/
+
+Faction city and region geography from Natural Earth populated places and admin-0 countries.
+https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/
+EU and African Union group membership and corporate site sources are documented in the
+offline builder and faction-sites.tsv. Starting diplomacy and corporate control of Antarctic stations are fictional.
+
+NOAA National Centers for Environmental Information. 2022. ETOPO 2022 Global Relief Model.
+https://www.ncei.noaa.gov/products/etopo-global-relief-model
+
+Local land elevation from USGS 3D Elevation Program 1 arc-second seamless DEMs.
+https://www.usgs.gov/3d-elevation-program
+
+Local land-cover data adapted from ESA WorldCover 10 m 2021 v200, CC BY 4.0.
+https://doi.org/10.5281/zenodo.7254221
+
+Global climate classes adapted from Beck et al. (2023), Scientific Data 10, 724,
+1991–2020 Köppen–Geiger mapping, CC BY 4.0.
+https://doi.org/10.1038/s41597-023-02549-6
+https://creativecommons.org/licenses/by/4.0/
+
+Supplemental ponds, lakes and reservoirs from USGS NHDWaterbody.
+https://www.usgs.gov/national-hydrography/national-hydrography-dataset
+Supplement filtered against water outlines © OpenStreetMap contributors.
+
+Any installed OpenStreetMap-derived pack is credited in its included license.
+https://www.openstreetmap.org/copyright

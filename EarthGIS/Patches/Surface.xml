@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/PlanetLayerDef[defName="Surface"]/worldGenSteps</xpath>
+    <value><li>EarthGIS_Surface</li><li>EarthGIS_Roads</li><li>EarthGIS_AtlasNames</li></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/PlanetLayerDef[defName="Surface"]/worldDrawLayers</xpath>
+    <value><li>EarthGIS.CoverageLayer</li></value>
+  </Operation>
+</Patch>
+

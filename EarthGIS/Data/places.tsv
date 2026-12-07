@@ -1,0 +1,959 @@
+land	88.38590	59.46494	160.0	Russia
+land	66.35569	-76.61899	160.0	Antarctica
+land	86.22009	39.52996	160.0	Asia
+land	-97.11588	43.81880	160.0	North America
+land	-155.48088	-8.02717	160.0	Polynesia
+land	82.22725	-77.91875	160.0	East Antarctica
+land	70.34741	-80.02270	160.0	Antarctic Plateau
+sea	-138.07261	80.60326	160.0	Arctic Ocean
+sea	-122.84351	-66.39765	160.0	Southern Ocean
+sea	-28.83960	34.22681	160.0	Atlantic Ocean
+sea	-147.38502	29.18835	160.0	Pacific Ocean
+sea	80.11848	-25.09911	160.0	Indian Ocean
+land	26.76544	1.21859	150.1	Africa
+land	-111.64165	-76.61899	146.0	West Antarctica
+land	-110.42655	56.82576	123.2	Canada
+land	-55.55792	-20.94647	117.1	South America
+land	110.81178	61.83893	115.7	Siberia
+land	34.43187	53.56130	109.4	Europe
+land	-99.68731	37.25535	100.2	United States of America
+land	98.58217	36.89858	92.5	People's Republic of China
+land	12.29701	-77.71025	91.8	Queen Maud Land
+land	10.08860	21.88276	91.6	Sahara
+land	-98.99292	72.57645	89.2	Canadian Arctic Archipelago
+land	118.42547	-80.07867	86.4	Wilkes Land
+land	162.74483	-13.19573	83.6	Melanesia
+land	153.69147	8.15687	80.9	Micronesia
+land	-49.72302	-14.22393	79.7	Brazil
+land	133.07651	-24.93398	79.1	Australia
+land	-100.92937	57.24318	77.4	Canadian Shield
+land	-37.63632	71.70083	77.3	Greenland
+land	129.28200	64.72277	74.2	Sakha Republic
+sea	-168.16922	-78.59680	73.6	Ross Sea
+land	-61.95935	-7.95385	70.0	Amazon basin
+land	-100.10571	65.99685	68.0	Nunavut
+land	-127.33228	-79.34496	66.5	Marie Byrd Land
+land	95.84633	64.75357	66.5	Krasnoyarsk Krai
+sea	134.20273	18.94793	65.7	Philippine Sea
+sea	-54.80975	-77.29639	63.6	Weddell Sea
+sea	38.32277	74.30298	62.7	Barents Sea
+land	107.50622	64.67387	61.2	Central Siberian Plateau
+sea	-6.79719	74.27731	58.3	Greenland Sea
+land	18.05217	16.09650	56.5	Sahel
+sea	161.80476	-40.33250	56.3	Tasman Sea
+land	-94.22062	78.68833	56.3	Queen Elizabeth Islands
+sea	62.87441	12.46483	55.8	Arabian Sea
+sea	2.04064	68.49776	55.4	Norwegian Sea
+sea	158.34497	-19.40845	55.4	Coral Sea
+sea	-170.89245	57.30590	55.0	Bering Sea
+land	28.53380	56.71933	54.7	North European Plain
+land	-45.22965	-15.51920	54.5	Brazilian Highlands
+land	66.32329	47.98391	54.4	Kazakhstan
+land	124.34053	7.61542	53.5	Malay Archipelago
+land	89.18608	33.40629	51.6	Tibetan Plateau
+land	79.79135	21.36865	50.4	Indian subcontinent
+land	-63.97133	-37.08564	50.1	Argentina
+land	80.23129	21.78394	50.1	India
+land	-152.01962	63.08747	50.0	Alaska
+sea	-60.04188	28.30959	49.9	Sargasso Sea
+sea	73.21463	74.80648	49.8	Kara Sea
+land	111.99043	-0.83621	49.7	Greater Sunda Islands
+land	-66.71682	-21.02822	49.5	Andes
+land	-121.42484	65.29025	49.3	Northwest Territories
+sea	112.74572	10.26033	48.8	South China Sea
+land	21.66571	-0.27300	47.8	Congo basin
+land	49.26617	21.82886	47.2	Arabian Peninsula
+sea	-72.72248	15.59433	46.3	Caribbean Sea
+land	-73.23322	-84.76009	45.9	Transantarctic Mountains
+land	-164.26017	-2.88183	45.6	Kiribati
+land	121.20869	-24.34482	45.3	Western Australia
+land	-88.65814	42.46732	45.1	Central Lowlands
+land	-100.82446	41.21012	44.4	Great Plains
+land	0.59545	27.97185	43.9	Algeria
+land	67.33601	51.09217	43.1	Kazakh Steppe
+land	-73.33139	53.90672	42.9	Quebec
+sea	149.93374	51.55200	41.9	Sea of Okhotsk
+land	22.43667	-4.05947	41.3	Democratic Republic of the Congo
+land	105.41720	46.82463	40.8	Mongolia
+land	87.09349	41.75010	39.7	Xinjiang
+land	-102.24213	23.63613	39.6	Mexico
+land	44.67340	24.22271	39.2	Saudi Arabia
+land	-57.06043	-11.11126	39.2	Mato Grosso Plateau
+sea	86.58950	14.52833	39.2	Bay of Bengal
+land	100.48332	17.79130	37.9	Mainland Southeast Asia
+land	29.77011	15.44761	37.6	Sudan
+land	125.65689	-25.31628	37.5	Western Plateau
+sea	3.95079	37.31953	37.5	Mediterranean Sea
+land	54.05768	32.43962	37.5	Iran
+land	143.06861	-19.92717	37.0	Queensland
+land	113.35194	0.09565	37.0	Indonesia
+land	13.51580	63.21536	36.7	Scandinavia
+land	-71.49053	18.49308	36.6	West Indies
+land	17.28423	26.38599	36.5	Libya
+sea	125.59776	76.00214	36.3	Laptev Sea
+land	169.49634	65.97529	36.1	Chukotka Autonomous Okrug
+land	158.53110	5.17133	35.8	Caroline Islands
+land	69.21167	67.58271	35.8	Yamalo-Nenets Autonomous Okrug
+land	39.03993	48.73981	35.6	Pontic-Caspian steppe
+land	-68.55351	-42.95981	35.5	Patagonia
+land	-136.21647	-81.50018	35.1	Rockefeller Plateau
+land	-125.19597	54.50949	34.4	British Columbia
+land	118.35580	45.34046	34.1	Inner Mongolia
+sea	-68.98912	74.37099	34.0	Baffin Bay
+sea	-52.71822	53.88588	33.9	Labrador Sea
+land	-63.46753	-3.82820	33.9	Amazonas
+sea	-57.83800	65.07883	33.9	Davis Strait
+land	-114.46787	47.47608	33.7	Rocky Mountains
+sea	-89.25791	25.74348	33.7	Gulf of Mexico
+land	-87.33650	49.45125	33.5	Ontario
+sea	-86.14255	60.33192	33.2	Hudson Bay
+land	106.05587	42.75986	32.9	Gobi Desert
+land	139.95398	37.67246	32.8	Japan
+sea	40.32390	-18.59724	32.6	Mozambique Channel
+land	133.50191	-21.27785	32.3	Northern Territory
+land	-98.80869	-79.24013	32.3	Hollick-Kenyon Plateau
+land	108.98879	57.69816	32.1	Irkutsk
+land	26.09462	-28.47021	31.9	South Africa
+sea	-135.95707	72.79460	31.9	Beaufort Sea
+land	152.16706	-75.61340	31.5	Talos Dome
+land	133.49976	54.59836	31.5	Khabarovsk Krai
+land	87.04911	31.88396	31.1	Tibet
+land	18.53588	15.39805	31.0	Chad
+land	-0.75523	17.56887	31.0	Mali
+land	-75.79547	-9.21118	31.0	Peru
+land	108.65717	46.27695	30.7	Mongolian Plateau
+land	18.85935	-11.92041	30.5	Angola
+sea	137.34596	43.07263	30.5	Sea of Japan
+land	9.88714	17.70635	30.1	Niger
+land	-52.02479	-3.71986	30.0	Pará
+land	-73.22829	-5.31023	29.8	Selva
+land	122.62482	12.65366	29.6	Philippines
+land	62.76287	42.06092	29.2	Turan Depression
+land	-115.00032	54.36309	29.0	Alberta
+land	141.64102	-25.73290	28.9	Great Artesian Basin
+land	38.93757	9.18464	28.9	Ethiopia
+land	-72.58701	4.10874	28.9	Colombia
+land	137.03209	-32.10148	28.8	South Australia
+land	-64.06578	-16.30195	28.8	Bolivia
+land	-97.21864	54.50940	28.7	Manitoba
+land	71.94041	62.14300	28.6	Khanty-Mansi Autonomous Okrug
+land	29.45526	26.82395	28.6	Egypt
+land	-76.79169	40.95215	28.5	Appalachian Mountains
+land	-105.93079	54.32557	28.5	Saskatchewan
+land	-11.49057	21.02244	28.4	Mauritania
+land	-136.79730	64.83387	28.1	Yukon
+land	41.45278	63.59652	28.0	Arkhangelsk
+land	12.33130	64.54565	27.9	Norway
+land	43.42867	4.71678	27.5	horn of Africa
+land	-63.96282	-32.66987	27.3	Pampas
+land	70.09931	30.41470	27.1	Pakistan
+land	154.08408	62.64929	27.1	Magadan
+land	35.49893	38.94768	27.0	Turkey
+land	-150.76725	69.06475	26.9	Brooks Range
+land	14.91685	62.18987	26.6	Sweden
+land	-156.77425	-1.84829	26.5	Line Islands
+sea	-172.26252	68.53004	26.4	Chukchi Sea
+land	35.57870	39.03861	26.4	Anatolia
+land	34.23626	-6.36284	26.3	Tanzania
+land	53.05498	63.83913	26.3	Komi Republic
+land	-71.50231	-35.68442	26.3	Chile
+land	146.45188	-32.86074	26.3	New South Wales
+land	-55.30871	-12.69893	26.0	Mato Grosso
+land	-5.17695	54.68599	26.0	British Isles
+land	7.90349	9.07261	26.0	Nigeria
+land	-65.41256	6.41582	25.9	Venezuela
+sea	3.11580	55.73982	25.7	North Sea
+land	159.81207	57.96460	25.5	Kamchatka Krai
+land	17.19553	-22.94473	25.5	Namibia
+land	149.71088	-25.24194	25.5	Great Dividing Range
+land	-164.88511	24.25040	25.4	Hawaiian Islands
+land	2.19447	46.72012	25.4	France
+land	96.01669	35.42112	25.3	Qinghai
+land	31.06986	48.80056	25.2	Ukraine
+land	127.45364	-2.80132	25.0	Maluku Islands
+land	20.58822	-22.65594	24.6	Kalahari Desert
+sea	125.53295	28.45599	24.6	East China Sea
+land	34.66831	-18.66099	24.6	Mozambique
+sea	75.95680	7.07263	24.5	Laccadive Sea
+land	-3.88524	32.80295	24.4	Atlas Mountains
+land	-99.66867	31.19509	24.2	Texas
+land	-87.60616	14.38300	24.1	Central America
+land	-60.83366	-24.57066	24.0	Gran Chaco
+land	141.97451	-5.50125	23.9	New Guinea
+sea	-147.35979	57.35908	23.8	Gulf of Alaska
+land	25.41340	-13.10186	23.8	Zambia
+land	65.19345	33.92405	23.7	Afghanistan
+land	27.43950	64.93372	23.7	Finland
+land	32.08903	65.30744	23.6	Murmansk
+land	-4.48420	39.93201	23.5	Iberian Peninsula
+land	55.80966	67.21802	23.3	Bolshezemelskaya Tundra
+sea	134.71310	-7.75356	23.2	Arafura Sea
+sea	127.78081	-4.80425	23.2	Banda Sea
+land	114.87490	1.41001	23.0	Borneo
+sea	-82.10295	-71.39830	22.9	Bellingshausen Sea
+land	174.55367	-40.84551	22.8	New Zealand
+land	118.04102	53.76689	22.8	Zabaykalsky Krai
+land	95.91990	19.27966	22.8	Myanmar
+land	-116.09763	38.96775	22.7	Great Basin
+land	90.10426	47.83091	22.4	Altai Mountains
+land	37.34235	10.89545	22.1	Ethiopian Highlands
+land	-9.91502	28.65508	22.1	Morocco
+land	127.58658	48.51135	22.1	Heilongjiang
+land	-3.48715	39.90652	22.0	Spain
+land	-83.87761	31.69282	22.0	Atlantic coastal plain
+land	-62.40383	55.87486	21.8	Newfoundland and Labrador
+land	24.20412	41.26777	21.7	Balkans
+sea	4.02660	2.63716	21.6	Gulf of Guinea
+land	51.27207	20.61866	21.5	Rub' al Khali
+sea	95.46063	11.06017	21.5	Andaman Sea
+land	46.71493	-18.82773	21.4	Madagascar
+land	29.10052	7.84614	21.4	South Sudan
+land	24.47869	-22.33677	21.4	Botswana
+land	20.61866	6.59551	21.3	Central African Republic
+land	-45.16083	-18.54444	21.3	Minas Gerais
+land	58.99751	38.96545	21.0	Turkmenistan
+land	130.17987	52.94772	21.0	Amur
+land	63.40393	41.36399	20.9	Uzbekistan
+land	81.57544	58.40230	20.9	Tomsk
+land	37.53487	0.44380	20.8	Kenya
+land	111.07056	53.59585	20.8	Republic of Buryatia
+sea	33.80382	44.13599	20.5	Black Sea
+land	-161.24990	-85.87182	20.5	Queen Maud Mountains
+land	-42.62703	-13.44278	20.5	Bahia
+land	10.47518	51.07590	20.3	Germany
+land	-38.82302	-6.88964	20.3	Caatinga
+land	-65.27688	-68.88081	20.3	Antarctic Peninsula
+land	102.29210	30.18392	20.3	Sichuan
+land	116.37231	35.28016	20.2	North China Plain
+land	78.76392	41.95637	20.2	Tian Shan
+land	84.34065	26.02173	20.2	Indo-Gangetic Plain
+land	-109.32141	46.69170	20.1	Montana
+sea	112.43228	-5.16488	20.1	Java Sea
+land	80.47017	30.54257	19.8	Himalayas
+land	159.44453	56.76921	19.8	Kamchatka Peninsula
+land	101.68016	13.02290	19.7	Thailand
+land	121.30814	48.53477	19.6	Greater Khingan
+land	42.48600	33.20203	19.5	Iraq
+land	-119.96328	37.24324	19.4	California
+land	102.88112	37.67857	19.3	Gansu
+land	106.79284	75.42881	19.3	Taymyr Peninsula
+land	19.15777	51.93142	19.3	Poland
+sea	50.50646	41.86507	19.2	Caspian Sea
+sea	38.49753	20.34176	18.7	Red Sea
+land	46.88848	5.28855	18.6	Somalia
+land	47.49073	15.85872	18.5	Yemen
+land	13.61399	7.37944	18.5	Cameroon
+land	56.29784	67.83792	18.5	Nenets Autonomous Okrug
+land	144.35987	-6.63696	18.4	Papua New Guinea
+sea	123.47740	35.99583	18.4	Yellow Sea
+sea	121.85296	4.32573	18.3	Celebes Sea
+land	-58.48117	-23.43657	17.8	Paraguay
+land	22.01797	-28.86219	17.7	Northern Cape
+land	101.24719	25.18450	17.6	Yunnan
+land	101.63033	-0.13912	17.6	Sumatra
+land	29.34906	-19.01309	17.3	Zimbabwe
+sea	127.43960	-11.04948	17.3	Timor Sea
+land	58.63688	59.89271	17.3	Ural Mountains
+land	12.67004	42.52080	17.3	Italy
+land	-1.95765	54.35037	17.3	United Kingdom
+land	124.50118	45.09671	16.8	Manchurian Plain
+land	-69.49972	6.37462	16.8	Llanos
+land	73.79449	26.64553	16.7	Rajasthan
+land	76.96486	16.23637	16.7	Deccan Plateau
+land	-106.05096	34.06769	16.7	New Mexico
+land	130.14192	55.60239	16.7	Stanovoy Range
+land	-54.77926	-20.62592	16.6	Mato Grosso do Sul
+land	86.28064	36.39901	16.6	Kunlun Mountains
+sea	18.98775	56.85874	16.6	Baltic Sea
+land	62.20412	59.08425	16.4	Sverdlovsk
+land	-116.63327	38.45967	16.4	Nevada
+land	-128.85741	55.00376	16.2	Coast Mountains
+land	-1.92964	54.33906	16.2	Great Britain
+land	-111.67972	34.15341	16.1	Arizona
+land	-50.25204	-15.94760	16.1	Goiás
+land	-168.91342	53.21189	16.1	Aleutian Islands
+land	-120.54049	44.09906	15.9	Oregon
+land	27.93898	53.73708	15.9	Belarus
+land	-105.53362	39.03217	15.9	Colorado
+land	73.08605	-73.74017	15.9	American Highland
+land	-107.53974	42.96952	15.9	Wyoming
+land	16.04037	-0.69668	15.9	Republic of the Congo
+land	107.85145	15.97036	15.8	Vietnam
+sea	-108.08800	-73.70783	15.8	Amundsen Sea
+land	24.25188	45.95669	15.7	Romania
+land	79.37422	23.96194	15.7	Madhya Pradesh
+land	69.70568	69.76667	15.6	Yamal Peninsula
+land	56.99242	20.85562	15.6	Oman
+sea	120.64259	8.93053	15.5	Sulu Sea
+land	114.55600	3.83967	15.5	Malaysia
+land	-45.27025	-5.73158	15.4	Maranhão
+land	75.39867	18.82246	15.4	Maharashtra
+land	-5.69515	7.53171	15.4	Ivory Coast
+land	106.72788	16.11570	15.3	Annamite Range
+land	-94.49195	46.42266	15.1	Minnesota
+land	139.37587	-5.28408	15.1	Papua
+land	56.41792	58.90047	15.1	Perm Krai
+land	-53.82422	-30.39316	15.0	Rio Grande do Sul
+land	80.01549	55.31575	15.0	Novosibirsk
+sea	-4.06304	45.86557	15.0	Bay of Biscay
+sea	102.05527	9.84229	14.9	Gulf of Thailand
+land	-115.43631	45.49236	14.8	Idaho
+land	67.76061	57.56607	14.7	Tyumen
+land	71.20142	35.83787	14.7	Hindu Kush
+land	41.10064	60.02626	14.5	Vologda
+land	144.56937	-36.58549	14.4	Victoria
+land	-48.41801	-9.26353	14.4	Tocantins
+land	50.49621	31.45786	14.4	Zagros Mountains
+land	-111.54396	39.50174	14.4	Utah
+land	-53.91877	-83.36505	14.3	Pensacola Mountains
+land	82.65908	52.49168	14.3	Altai Republic
+land	139.84119	37.49146	14.3	Honshu
+land	-1.20254	12.25222	14.3	Burkina Faso
+land	-100.24377	44.21299	14.2	South Dakota
+land	77.37110	-80.37042	14.2	Dome A
+land	39.70265	-77.32659	14.2	Dome F
+land	123.37709	-75.10272	14.2	Dome C
+sea	51.06752	27.25531	14.1	Persian Gulf
+land	94.16555	51.73390	14.1	Tuva Republic
+land	-98.32080	38.53288	14.0	Kansas
+land	80.77938	27.14757	14.0	Uttar Pradesh
+land	-49.23813	-22.53234	14.0	São Paulo
+land	-100.44220	47.44622	14.0	North Dakota
+land	-100.00838	41.51073	13.9	Nebraska
+land	75.07265	41.21045	13.9	Kyrgyzstan
+land	126.15763	43.57380	13.9	Jilin
+land	11.62635	-0.85620	13.8	Gabon
+land	108.99493	23.88932	13.8	Guangxi
+land	-119.77312	47.29143	13.7	Washington
+land	-78.28298	-1.77554	13.6	Ecuador
+land	7.26006	45.88959	13.6	Alps
+land	-41.89664	-6.82037	13.6	Piauí
+land	73.18032	56.00875	13.5	Omsk
+land	109.57085	35.64906	13.5	Shaanxi
+land	-9.67245	9.94924	13.5	Guinea
+land	115.64004	39.32070	13.3	Hebei
+land	56.33568	54.01933	13.3	Bashkortostan
+land	-63.43530	-10.83368	13.3	Rondônia
+land	32.68193	1.32700	13.3	Uganda
+land	-1.06849	7.97708	13.3	Ghana
+land	104.68256	18.20725	13.3	Laos
+land	-18.44208	64.97783	13.2	Iceland
+land	111.36369	27.36951	13.2	Hunan
+land	-83.81296	-79.23037	13.1	Ellsworth Mountains
+land	-151.95163	62.60767	13.0	Alaska Range
+land	-92.49784	38.30694	13.0	Missouri
+land	50.24560	58.58095	12.9	Kirov
+land	135.11254	45.36018	12.9	Primorsky Krai
+land	38.55333	34.82871	12.9	Syria
+land	-61.22448	1.90615	12.8	Roraima
+land	-97.22039	35.34591	12.7	Oklahoma
+land	-51.81873	-24.59717	12.6	Paraná
+land	112.94543	31.16312	12.6	Hubei
+land	44.33438	42.71758	12.5	Caucasus Mountains
+land	-58.96067	4.85051	12.4	Guyana
+land	-85.20643	43.74800	12.4	Michigan
+land	-55.80659	-32.53486	12.4	Uruguay
+land	-121.79293	45.55463	12.3	Cascade Range
+land	171.30311	-43.56578	12.2	South Island
+land	-90.37265	44.72893	12.2	Wisconsin
+land	-14.65973	14.52710	12.2	Senegal
+land	53.54383	52.43406	12.1	Orenburg
+land	71.87027	22.39446	12.1	Gujarat
+land	26.58861	-32.06397	12.1	Eastern Cape
+land	113.11576	33.86238	12.1	Henan
+land	75.50373	15.06539	12.0	Karnataka
+land	112.43510	37.64887	12.0	Shanxi
+land	106.62259	26.92843	12.0	Guizhou
+land	115.93586	1.00706	11.9	East Kalimantan
+land	122.41678	41.11694	11.9	Liaoning
+land	-93.15799	41.94286	11.9	Iowa
+land	118.04192	36.29494	11.9	Shandong
+land	-89.46648	39.78811	11.8	Illinois
+land	114.86317	22.88328	11.8	Guangdong
+land	101.77788	5.33530	11.8	Malay Peninsula
+land	115.48335	27.25254	11.7	Jiangxi
+land	8.87921	33.78037	11.7	Tunisia
+land	70.36738	44.80798	11.7	Betpak-Dala
+land	73.90627	31.14930	11.7	Punjab
+land	105.09925	12.55496	11.6	Cambodia
+land	70.92037	38.87026	11.5	Tajikistan
+land	-83.24623	32.66775	11.5	Georgia
+land	44.45194	49.33546	11.3	Volgograd
+land	-76.07478	42.87521	11.2	New York
+land	46.09949	9.68962	11.2	Somaliland
+sea	-93.54759	19.64854	11.1	Bay of Campeche
+land	-81.69118	28.02564	11.1	Florida
+land	79.61000	15.89784	11.1	Andhra Pradesh
+land	21.80692	39.08447	11.0	Greece
+land	-92.47082	34.74907	11.0	Arkansas
+land	83.07438	28.39092	11.0	Nepal
+land	84.52728	20.24243	11.0	Odisha
+land	117.14345	31.98563	11.0	Anhui
+land	32.95035	59.88849	10.9	Leningrad
+land	86.81725	54.50443	10.9	Kemerovo
+land	46.57252	51.30554	10.9	Saratov
+land	126.81094	40.37112	10.8	North Korea
+land	-86.71834	32.57779	10.8	Alabama
+land	-80.40985	35.23239	10.7	North Carolina
+land	-70.74122	-9.05663	10.7	Acre
+land	35.30272	57.23666	10.6	Tver
+land	22.16468	-32.62238	10.6	Western Cape
+land	-77.79878	41.02539	10.6	Pennsylvania
+land	25.15912	42.73318	10.6	Bulgaria
+land	113.42028	-1.39694	10.5	Central Kalimantan
+land	61.52736	54.17915	10.5	Chelyabinsk
+land	-39.44999	-5.33593	10.5	Ceará
+land	40.95780	48.09942	10.5	Rostov
+land	111.13852	-0.50670	10.4	West Kalimantan
+land	89.86819	23.68069	10.4	Bangladesh
+land	26.59398	-28.66879	10.4	Free State
+land	-89.76229	32.60562	10.4	Mississippi
+land	-56.13795	3.95151	10.3	Suriname
+land	81.51229	20.97685	10.3	Chhattisgarh
+land	175.98455	-38.01873	10.2	North Island
+land	-82.72310	40.27457	10.1	Ohio
+land	-91.64884	30.97444	10.1	Louisiana
+land	-52.03296	1.59925	10.1	Amapá
+land	77.63169	35.52329	10.0	Karakoram
+land	29.34145	-23.77904	10.0	Limpopo
+land	19.11827	47.18467	10.0	Hungary
+land	-7.96618	53.41929	10.0	Ireland
+land	117.80981	25.96496	9.9	Fujian
+land	44.32939	56.28246	9.9	Nizhny Novgorod
+land	-86.35632	35.83989	9.9	Tennessee
+land	143.05108	50.05625	9.9	Sakhalin
+land	78.36762	10.77444	9.9	Tamil Nadu
+land	-85.54351	12.83057	9.8	Nicaragua
+land	-84.75146	37.81147	9.8	Kentucky
+land	-78.45841	37.98719	9.7	Virginia
+land	38.10521	15.17661	9.7	Eritrea
+land	65.43849	55.47096	9.6	Kurgan
+land	74.07146	38.29279	9.6	Pamir mountains
+land	14.75207	47.70073	9.5	Austria
+land	33.73810	-13.30723	9.5	Malawi
+land	-86.17296	39.85569	9.4	Indiana
+lake	-87.72694	47.71836	9.4	Lake Superior
+land	15.51465	49.80903	9.4	Czech Republic
+land	79.27491	17.87470	9.4	Telangana
+land	127.99554	36.45020	9.4	South Korea
+land	119.94053	32.94287	9.3	Jiangsu
+land	-69.17374	45.26657	9.3	Maine
+land	2.27918	9.30281	9.3	Benin
+land	50.70605	55.32205	9.3	Republic of Tatarstan
+land	-8.30439	39.59365	9.3	Portugal
+land	-77.95792	21.52671	9.3	Cuba
+land	24.39050	56.86025	9.2	Latvia
+land	-87.24430	14.49294	9.2	Honduras
+land	25.24996	-26.36269	9.2	North West
+land	43.80126	58.44912	9.1	Kostroma
+land	119.74089	29.16855	9.1	Zhejiang
+land	24.16490	55.14998	9.1	Lithuania
+land	47.73151	40.13975	9.1	Azerbaijan
+land	-90.28192	15.78535	9.1	Guatemala
+land	12.43387	41.90310	9.0	Vatican City
+land	167.02827	-15.13726	9.0	Vanuatu
+land	158.24224	6.88799	9.0	Federated States of Micronesia
+land	171.10560	7.12458	9.0	Marshall Islands
+land	145.74582	15.19495	9.0	Northern Mariana Islands
+land	-64.76042	17.72815	9.0	United States Virgin Islands
+land	144.78355	13.47778	9.0	Guam
+land	-170.71918	-14.29717	9.0	American Samoa
+land	-66.40702	18.23328	9.0	Puerto Rico
+land	-36.46101	-54.43130	9.0	South Georgia and the South Sandwich Islands
+land	72.41478	-7.32207	9.0	British Indian Ocean Territory
+land	-5.70366	-15.93477	9.0	Saint Helena
+land	-128.31687	-24.36768	9.0	Pitcairn Islands
+land	-63.08435	18.21104	9.0	Anguilla
+land	-58.76989	-51.80146	9.0	Falkland Islands
+land	-81.26226	19.31733	9.0	Cayman Islands
+land	-64.71481	32.34482	9.0	Bermuda
+land	-64.61976	18.42490	9.0	British Virgin Islands
+land	-71.74555	21.81204	9.0	Turks and Caicos Islands
+land	-62.18677	16.74595	9.0	Montserrat
+land	-2.12254	49.20933	9.0	Jersey
+land	-2.58675	49.45957	9.0	Guernsey
+land	-4.51139	54.24617	9.0	Isle of Man
+land	55.12543	24.34412	9.0	United Arab Emirates
+land	-61.25254	10.43433	9.0	Trinidad and Tobago
+land	-175.24721	-21.16504	9.0	Tonga
+land	1.02761	8.61401	9.0	Togo
+land	125.69663	-8.92759	9.0	East Timor
+land	120.81955	23.58977	9.0	Taiwan
+land	8.42342	46.79385	9.0	Switzerland
+land	31.44747	-26.56685	9.0	Eswatini
+land	80.65931	7.90747	9.0	Sri Lanka
+land	160.15284	-9.61284	9.0	Solomon Islands
+land	19.63901	48.68137	9.0	Slovakia
+land	14.61274	46.14888	9.0	Slovenia
+land	103.82304	1.34834	9.0	Singapore
+land	-11.86173	8.44819	9.0	Sierra Leone
+land	55.48731	-4.67168	9.0	Seychelles
+land	21.00490	44.20715	9.0	Serbia
+land	6.59061	0.17400	9.0	São Tomé and Príncipe
+land	12.45739	43.94377	9.0	San Marino
+land	-172.45217	-13.61177	9.0	Samoa
+land	-61.20106	13.24863	9.0	Saint Vincent and the Grenadines
+land	-60.98026	13.89058	9.0	Saint Lucia
+land	-62.75067	17.32104	9.0	Saint Kitts and Nevis
+land	29.97384	-1.91387	9.0	Rwanda
+land	51.15072	25.33711	9.0	Qatar
+land	-81.48037	8.41113	9.0	Panama
+land	134.58913	7.55986	9.0	Palau
+land	-169.86912	-19.05771	9.0	Niue
+land	-159.78865	-21.21860	9.0	Cook Islands
+land	5.49129	52.08945	9.0	Netherlands
+land	-69.98869	12.52373	9.0	Aruba
+land	-68.98460	12.19495	9.0	Curaçao
+land	166.93218	-0.52017	9.0	Nauru
+land	-12.58595	24.23140	9.0	Western Sahara
+land	19.28241	42.70894	9.0	Montenegro
+land	28.82302	46.97122	9.0	Moldova
+land	7.40919	43.75183	9.0	Monaco
+land	57.58031	-20.27778	9.0	Mauritius
+land	14.42226	35.92185	9.0	Malta
+land	73.50429	4.19929	9.0	Maldives
+land	21.73322	41.59019	9.0	North Macedonia
+land	6.08125	49.80681	9.0	Luxembourg
+land	9.52569	47.16528	9.0	Liechtenstein
+land	-9.62905	6.43479	9.0	Liberia
+land	28.16927	-29.60908	9.0	Lesotho
+land	35.92126	33.86743	9.0	Lebanon
+land	47.40449	29.31147	9.0	Kuwait
+land	20.89671	42.57627	9.0	Kosovo
+land	36.30039	31.27769	9.0	Jordan
+land	-77.15643	18.09971	9.0	Jamaica
+land	34.66996	31.45105	9.0	Israel
+land	35.26034	31.94910	9.0	Palestine
+land	-72.25003	18.95352	9.0	Haiti
+land	-14.60890	11.80249	9.0	Guinea-Bissau
+land	-61.67428	12.14680	9.0	Grenada
+land	-14.35995	13.44177	9.0	The Gambia
+land	-56.32412	46.94475	9.0	Saint Pierre and Miquelon
+land	-178.15158	-14.26982	9.0	Wallis and Futuna
+land	-63.05522	18.09751	9.0	Saint Martin
+land	-62.83724	17.90364	9.0	Saint Barthélemy
+land	-149.47039	-17.65381	9.0	French Polynesia
+land	165.25732	-21.23438	9.0	New Caledonia
+land	70.23855	-49.18691	9.0	French Southern and Antarctic Lands
+land	20.05203	60.24714	9.0	Åland
+land	177.97771	-17.80303	9.0	Fiji
+land	25.50183	58.61719	9.0	Estonia
+land	10.50233	1.67888	9.0	Equatorial Guinea
+land	-88.91242	13.79785	9.0	El Salvador
+land	-70.12398	18.76807	9.0	Dominican Republic
+land	-61.35737	15.46250	9.0	Dominica
+land	42.39978	11.78423	9.0	Djibouti
+land	-6.93724	62.13530	9.0	Faroe Islands
+land	9.26378	56.26387	9.0	Denmark
+land	33.45556	35.31396	9.0	Turkish Republic of Northern Cyprus
+land	32.97761	34.87988	9.0	Cyprus
+land	15.33992	44.73621	9.0	Croatia
+land	-83.65524	9.63337	9.0	Costa Rica
+land	43.32317	-11.68301	9.0	Comoros
+land	113.51147	22.21948	9.0	Macau
+land	114.11596	22.43279	9.0	Hong Kong
+land	-23.64889	15.10808	9.0	Cape Verde
+land	29.91437	-3.37754	9.0	Burundi
+land	114.49097	4.50242	9.0	Brunei
+land	17.92206	43.92825	9.0	Bosnia and Herzegovina
+land	90.32702	27.50574	9.0	Bhutan
+land	-88.73735	17.13840	9.0	Belize
+land	4.79757	50.50342	9.0	Belgium
+land	-59.55058	13.17480	9.0	Barbados
+land	50.54903	26.03040	9.0	Bahrain
+land	-78.02954	24.73066	9.0	The Bahamas
+land	105.65385	-10.50273	9.0	Australian Indian Ocean Territories
+land	73.50906	-53.06055	9.0	Heard Island and McDonald Islands
+land	167.95101	-29.05591	9.0	Norfolk Island
+land	123.58384	-12.42993	9.0	Ashmore and Cartier Islands
+land	44.83659	40.08748	9.0	Armenia
+land	-61.78566	17.08398	9.0	Antigua and Barbuda
+land	1.57208	42.53960	9.0	Andorra
+land	20.00418	41.18210	9.0	Albania
+land	77.26187	35.40725	9.0	Siachen Glacier
+land	-63.05328	18.04341	9.0	Sint Maarten
+land	179.20666	-8.50039	9.0	Tuvalu
+land	146.67118	-42.14176	9.0	Tasmania
+land	148.95493	-35.54588	9.0	Australian Capital Territory
+land	150.67488	-35.15079	9.0	Jervis Bay Territory
+land	-47.78672	-15.78458	9.0	Federal
+land	-42.32317	-22.06468	9.0	Rio de Janeiro
+land	-40.45800	-19.61038	9.0	Espírito Santo
+land	-37.15271	-10.51969	9.0	Sergipe
+land	-36.72428	-9.61385	9.0	Alagoas
+land	-36.64598	-5.89775	9.0	Rio Grande do Norte
+land	-37.93176	-8.38625	9.0	Pernambuco
+land	-36.75379	-7.09486	9.0	Paraíba
+land	-49.98717	-27.66469	9.0	Santa Catarina
+land	-66.24909	46.56397	9.0	New Brunswick
+land	-64.22256	44.77276	9.0	Nova Scotia
+land	-63.99834	46.52534	9.0	Prince Edward Island
+land	-72.65967	41.55037	9.0	Connecticut
+land	-75.57571	39.16995	9.0	Delaware
+land	-155.44663	19.61772	9.0	Hawaii
+land	-72.09041	42.19646	9.0	Massachusetts
+land	-75.97678	38.83162	9.0	Maryland
+land	-71.55201	43.99432	9.0	New Hampshire
+land	-74.41977	40.11702	9.0	New Jersey
+land	-71.59336	41.67441	9.0	Rhode Island
+land	-80.54117	33.59079	9.0	South Carolina
+land	-72.78790	43.83999	9.0	Vermont
+land	-80.26542	38.92910	9.0	West Virginia
+land	107.85027	30.18392	9.0	Chongqing
+land	116.62613	40.22884	9.0	Beijing
+land	88.43155	27.60490	9.0	Sikkim
+land	109.61730	19.18945	9.0	Hainan
+land	105.97311	37.32035	9.0	Ningxia
+land	117.35325	39.44581	9.0	Tianjin
+land	121.35336	31.10083	9.0	Shanghai
+land	97.14252	3.88168	9.0	Aceh
+land	107.63782	-6.88550	9.0	West Java
+land	109.92179	-7.35110	9.0	Central Java
+land	102.52122	-3.53472	9.0	Bengkulu
+land	106.10229	-6.46323	9.0	Banten
+land	106.83975	-6.15601	9.0	Jakarta
+land	105.10371	-4.83425	9.0	Lampung
+land	104.39489	-3.31153	9.0	South Sumatra
+land	106.01976	-2.24805	9.0	Bangka Belitung Islands
+land	115.26871	-8.47231	9.0	Bali
+land	112.80544	-7.75141	9.0	East Java
+land	115.50625	-2.79084	9.0	South Kalimantan
+land	120.58934	-8.51821	9.0	East Nusa Tenggara
+land	119.95945	-3.81045	9.0	South Sulawesi
+land	119.39416	-2.21745	9.0	West Sulawesi
+land	108.20951	3.93591	9.0	Riau Islands
+land	122.24197	0.67515	9.0	Gorontalo
+land	102.73476	-1.75966	9.0	Jambi
+land	134.04656	-2.30679	9.0	West Papua
+land	99.20184	2.26103	9.0	North Sumatra
+land	101.54723	0.68746	9.0	Riau
+land	124.57382	1.00879	9.0	North Sulawesi
+land	127.95405	0.65974	9.0	North Maluku
+land	100.83664	-0.81274	9.0	West Sumatra
+land	110.41540	-7.88208	9.0	Yogyakarta
+land	130.19370	-3.32246	9.0	Maluku
+land	117.26197	-8.59492	9.0	West Nusa Tenggara
+land	121.90484	-3.86748	9.0	Southeast Sulawesi
+land	122.12060	-0.95332	9.0	Central Sulawesi
+land	77.42456	33.92565	9.0	Ladakh
+land	76.77996	30.73106	9.0	Chandigarh
+land	77.11901	28.66117	9.0	Delhi
+land	77.31976	31.82751	9.0	Himachal Pradesh
+land	76.23460	29.29028	9.0	Haryana
+land	75.27425	33.52604	9.0	Jammu and Kashmir
+land	76.42526	10.53515	9.0	Kerala
+land	73.06845	8.28418	9.0	Lakshadweep
+land	72.97907	20.18953	9.0	Dadra and Nagar Haveli and Daman and Diu
+land	74.06183	15.35171	9.0	Goa
+land	92.84085	12.49580	9.0	Andaman and Nicobar Islands
+land	90.77656	26.07190	9.0	Assam
+land	93.85535	24.78853	9.0	Manipur
+land	94.54334	26.13791	9.0	Nagaland
+land	91.27081	25.56401	9.0	Meghalaya
+land	79.27205	30.05683	9.0	Uttarakhand
+land	85.12616	23.65738	9.0	Jharkhand
+land	88.06656	24.42156	9.0	West Bengal
+land	86.10670	25.91043	9.0	Bihar
+land	79.82938	10.82870	9.0	Puducherry
+land	94.98865	28.05570	9.0	Arunachal Pradesh
+land	92.85446	23.18746	9.0	Mizoram
+land	91.72104	23.74238	9.0	Tripura
+land	40.12030	44.41482	9.0	Republic of Adygea
+land	41.71078	43.86359	9.0	Karachay-Cherkess Republic
+land	45.01845	43.10097	9.0	Republic of Ingushetia
+land	43.39309	43.46044	9.0	Kabardino-Balkaria
+land	44.27307	43.19041	9.0	Republic of North Ossetia-Alania
+land	43.65499	44.93737	9.0	Stavropol Krai
+land	21.37570	54.79023	9.0	Kaliningrad
+land	31.83940	58.17764	9.0	Novgorod
+land	29.19187	57.30512	9.0	Pskov
+land	30.34298	59.92998	9.0	Saint Petersburg
+land	33.12534	52.90083	9.0	Bryansk
+land	32.87939	54.74048	9.0	Smolensk
+land	35.71496	65.08577	9.0	Karelia
+land	41.64059	57.08015	9.0	Ivanovo
+land	39.08975	57.74146	9.0	Yaroslavl
+land	35.12894	54.30265	9.0	Kaluga
+land	36.16535	51.66207	9.0	Kursk
+land	38.89727	52.74368	9.0	Lipetsk
+land	38.87933	55.58641	9.0	Moscow
+land	36.33496	52.81443	9.0	Oryol
+land	37.39769	53.89420	9.0	Tula
+land	37.23726	50.62351	9.0	Belgorod
+land	38.07796	45.13893	9.0	Krasnodar Krai
+land	44.55306	54.44129	9.0	Republic of Mordovia
+land	44.77637	53.13514	9.0	Penza
+land	40.57526	54.30446	9.0	Ryazan
+land	41.57806	52.71503	9.0	Tambov
+land	40.58270	55.96397	9.0	Vladimir
+land	40.06650	50.86608	9.0	Voronezh
+land	47.90116	56.57014	9.0	Mari El Republic
+land	52.75436	57.14320	9.0	Udmurt Republic
+land	47.66053	47.18140	9.0	Astrakhan
+land	47.14980	55.48129	9.0	Chuvash Republic
+land	45.42999	46.47804	9.0	Republic of Kalmykia
+land	50.11342	53.23538	9.0	Samara
+land	47.41249	53.74348	9.0	Ulyanovsk
+land	90.37125	53.36928	9.0	Republic of Khakassia
+land	45.76222	43.25939	9.0	Chechen Republic
+land	46.95536	43.07440	9.0	Republic of Dagestan
+land	132.64053	48.58474	9.0	Jewish
+land	28.03583	-25.98895	9.0	Gauteng
+land	30.45479	-25.72457	9.0	Mpumalanga
+land	30.40794	-28.94542	9.0	KwaZulu-Natal
+land	146.71026	-42.14428	9.0	Mainland Tasmania
+land	82.95503	28.11226	9.0	Siwalik Hills
+land	71.87060	40.66691	9.0	Fergana Valley
+land	92.55621	11.92683	9.0	Andaman Islands
+land	93.27735	8.01746	9.0	Nicobar Islands
+sea	120.86780	22.05929	9.0	Luzon Strait
+sea	-54.92212	-61.16150	9.0	Scotia Sea
+sea	-5.35082	53.32602	9.0	Irish Sea
+sea	-64.03745	-64.55027	9.0	Drake Passage
+lake	17.35442	59.43823	9.0	Mälaren
+lake	31.65540	60.83479	9.0	Ladoga
+lake	31.01251	1.72227	9.0	Albert
+lake	-80.96897	42.24233	9.0	Lake Erie
+lake	14.51550	13.05449	9.0	Chad
+lake	34.52022	-11.94824	9.0	Malawi
+lake	32.87244	-1.26255	9.0	Nyanza
+lake	108.15374	53.62432	9.0	Baikal
+lake	-97.48475	52.40508	9.0	Winnipeg
+lake	-113.52922	61.89539	9.0	Great Slave
+lake	-77.65721	43.84194	9.0	Lake Ontario
+lake	-120.32486	65.92324	9.0	Great Bear
+lake	-82.65042	42.48386	9.0	Saint Clair
+lake	13.29867	58.88191	9.0	Vänern
+lake	-80.84927	26.93333	9.0	Okeechobee
+lake	-85.45733	11.59468	9.0	Nicaragua
+lake	37.27932	11.95684	9.0	Tana
+lake	-69.31445	-15.93418	9.0	Titicaca
+lake	-100.26306	53.65493	9.0	Cedar
+lake	34.88044	61.88796	9.0	Onega
+lake	-112.49719	41.18293	9.0	Great Salt
+lake	-87.08549	43.87922	9.0	Lake Michigan
+lake	-82.28992	44.79055	9.0	Lake Huron
+lake	-97.66490	24.68616	9.0	Laguna Madre
+lake	-103.43006	58.11294	9.0	Wollaston
+lake	-110.07197	59.06228	9.0	Athabasca
+lake	-73.85812	50.68135	9.0	Mistassini
+lake	5.40808	52.64407	9.0	IJsselmeer
+lake	38.37489	58.60212	9.0	Rybinsk
+lake	77.06962	42.44790	9.0	Issyk-Kul
+lake	-94.79734	49.43228	9.0	Woods
+lake	-88.35500	49.84268	9.0	Nipigon
+lake	-102.35792	57.20056	9.0	Reindeer
+lake	-75.89376	43.21560	9.0	Oneida
+lake	-155.12562	59.57017	9.0	Iliamna
+lake	-120.03304	39.11685	9.0	Tahoe
+lake	83.46089	48.66755	9.0	Zaysan
+lake	-88.41800	43.98411	9.0	Winnebago
+lake	-70.43605	66.48923	9.0	Nettilling
+lake	36.05779	3.55854	9.0	Turkana
+lake	-101.63237	63.11191	9.0	Dubawnt
+lake	-95.39570	64.17590	9.0	Baker
+lake	19.91750	54.54983	9.0	Vistula Lagoon
+lake	-73.32544	44.41379	9.0	Champlain
+lake	-115.87637	33.37671	9.0	Salton Sea
+lake	-118.08877	63.34756	9.0	Martre
+lake	-72.80651	-41.12485	9.0	Llanquihue
+lake	118.52563	33.24421	9.0	Hongze Lake
+lake	100.49604	51.06396	9.0	Khövsgöl Nuur
+lake	92.77160	50.34277	9.0	Uvs
+lake	28.70057	-9.00688	9.0	Mweru
+lake	132.40560	44.89702	9.0	Khanka
+lake	104.08961	12.82439	9.0	Tonlé Sap
+lake	100.15478	36.87788	9.0	Qinghai
+lake	71.13810	68.04209	9.0	Yarroto Vtoroe
+lake	43.25383	33.99656	9.0	Tharthar
+lake	43.59971	32.77029	9.0	Milh
+lake	35.48553	31.53320	9.0	Dead Sea
+lake	27.85883	58.03147	9.0	Pihkva
+lake	-72.02115	48.59238	9.0	Saint-Jean
+lake	-77.12756	42.54468	9.0	Keuka
+lake	-76.70838	42.71313	9.0	Cayuga
+lake	4.55594	10.26716	9.0	Kainji
+lake	45.49919	37.69307	9.0	Urmia
+lake	-106.49623	57.47014	9.0	Cree
+lake	-102.25723	60.27952	9.0	Kasba
+lake	57.39159	41.94053	9.0	Sarygamysh
+lake	77.25359	54.84412	9.0	Chany
+lake	81.72299	46.11550	9.0	Alakol
+lake	-74.39493	56.11680	9.0	Wiyâshâkimî
+lake	-79.79867	46.26062	9.0	Nipissing
+lake	117.39329	48.94634	9.0	Hulun
+lake	29.78510	-11.12373	9.0	Bangweulu
+lake	27.95783	69.07310	9.0	Inari
+lake	27.38944	64.31948	9.0	Oulujärvi
+lake	27.48936	58.60964	9.0	Peipus
+lake	29.12991	-2.03711	9.0	Kivu
+lake	29.57704	-0.39561	9.0	Edward
+lake	120.16173	31.24001	9.0	Tai
+lake	-62.59342	-30.72124	9.0	Mar Chiquita
+lake	32.71625	49.29119	9.0	Kremenchuk
+lake	-75.57614	53.68052	9.0	La Grande 3
+lake	-76.73792	53.83411	9.0	Robert-Bourassa
+lake	-71.64606	18.48220	9.0	Enriquillo
+lake	-76.77115	53.23152	9.0	Sakami
+lake	-73.02918	-50.29746	9.0	Argentino
+lake	90.58942	30.75566	9.0	Namtso
+lake	33.34222	38.83279	9.0	Tuz
+lake	-106.10415	60.01382	9.0	Scott
+lake	29.66941	62.85151	9.0	Rikkavesi
+lake	160.07059	69.31152	9.0	Nerpichye
+lake	71.61468	67.97148	9.0	Yarroto Pervoe
+lake	70.32445	70.06553	9.0	Ozero Neyto
+lake	70.85581	70.04373	9.0	Ozero Yambuto
+lake	34.77946	63.39097	9.0	Vygozero
+lake	33.62481	63.32886	9.0	Segozero
+lake	30.69342	62.90669	9.0	Koitere
+lake	29.84675	63.15137	9.0	Pielinen
+lake	32.11621	65.63989	9.0	Topozero
+lake	87.06192	41.94124	9.0	Bosten
+lake	31.32795	58.31406	9.0	Ilmen
+lake	116.07036	29.26589	9.0	Poyang
+lake	116.37430	30.03413	9.0	Daguan Lake
+lake	116.11844	29.96401	9.0	Longgan
+lake	114.50569	30.22341	9.0	Liangzi
+lake	88.95494	31.76833	9.0	Siling
+lake	92.35517	48.07610	9.0	Khar-Us
+lake	175.91966	-38.82871	9.0	Taupo
+lake	6.31812	46.37288	9.0	Geneva
+lake	-6.41424	54.61353	9.0	Neagh
+lake	14.50188	58.34678	9.0	Vättern
+lake	42.82903	38.66748	9.0	Van
+lake	-110.33808	44.44165	9.0	Yellowstone
+lake	-153.61240	70.61860	9.0	Teshekpuk
+lake	-114.09814	47.91167	9.0	Flathead
+lake	-114.46805	36.17056	9.0	Mead
+lake	-112.02548	58.56951	9.0	Claire
+lake	-64.13629	54.25959	9.0	Smallwood
+lake	101.15315	74.49646	9.0	Taymyr
+lake	-89.09127	15.57390	9.0	Izabal
+lake	149.11699	72.03513	9.0	Mogotoyevo
+lake	89.37284	37.55657	9.0	Ayakum
+lake	14.40560	63.05745	9.0	Storsjön
+lake	-90.69293	51.06719	9.0	St. Joseph
+lake	32.07385	-7.85493	9.0	Rukwa
+lake	102.65078	18.60708	9.0	Nam Ngum Dam
+lake	-74.62300	48.53938	9.0	Gouin
+lake	119.31802	32.96057	9.0	Gaoyou
+lake	87.73901	69.79663	9.0	Pyasino
+lake	15.83479	59.23235	9.0	Hjälmaren
+lake	-72.81925	55.09368	9.0	Bienville
+lake	37.62427	60.20959	9.0	Beloe
+lake	-55.09742	4.73599	9.0	Brokopondo
+lake	35.80600	-3.60615	9.0	Manyara
+lake	37.94185	6.28518	9.0	Abaya
+lake	17.84069	67.59907	9.0	Akkajaure
+lake	17.85248	46.88882	9.0	Balaton
+lake	-111.34973	42.01021	9.0	Bear
+lake	-111.78349	40.21567	9.0	Utah
+lake	-94.43512	47.17424	9.0	Leech
+lake	-90.47440	48.88145	9.0	Mille Lacs
+lake	-75.82921	46.84192	9.0	Baskatong
+lake	-72.41129	-40.21133	9.0	Ranco
+lake	-121.22820	60.57412	9.0	Trout
+lake	-72.61257	-49.61333	9.0	Viedma
+lake	18.02082	-0.83384	9.0	Tumba
+lake	116.44858	30.16760	9.0	Po
+lake	117.68984	47.80093	9.0	Buir
+lake	83.03623	31.54883	9.0	Ang Laren
+lake	86.57299	31.07095	9.0	Tangra Yumco
+lake	79.59051	52.98513	9.0	Kulundinskoe
+lake	73.28983	53.22747	9.0	Siletiteniz
+lake	80.04636	55.46555	9.0	Ubinskoye
+lake	34.39154	67.71257	9.0	Umbozero
+lake	32.16222	66.66294	9.0	Kovdozero
+lake	170.56381	-43.77627	9.0	Tekapo
+lake	141.85692	72.53110	9.0	Bustakh
+lake	90.90206	28.99690	9.0	Yamdrok
+lake	71.81272	56.12883	9.0	Ozero Tenis
+lake	67.46627	55.78591	9.0	Ozero Chernoye
+lake	158.73061	70.05098	9.0	Bolshoe Morskoe
+lake	160.22619	69.44370	9.0	Chukochye
+lake	118.85309	31.47852	9.0	Shijiu
+lake	113.32554	29.86194	9.0	Hong
+lake	26.04265	58.28696	9.0	Võrtsjärv
+lake	117.55749	31.57449	9.0	Chao
+lake	-65.08749	44.21599	9.0	Rossignol
+lake	-66.01171	45.98789	9.0	Foshay Lake
+lake	-120.41248	41.95479	9.0	Goose
+lake	-119.58001	40.05515	9.0	Pyramid
+lake	45.35483	40.37498	9.0	Sevan
+lake	117.23510	34.59968	9.0	Nansi
+lake	114.21965	30.01370	9.0	Futou Lake
+lake	-119.63647	37.02930	9.0	Millerton
+lake	-119.74016	68.50642	9.0	Bluenose
+lake	-70.43933	49.60769	9.0	Pipmuacan
+lake	-57.41193	48.95901	9.0	Grand Lake
+lake	-126.00655	67.19048	9.0	Colville
+lake	-118.47547	65.03645	9.0	Hottah
+lake	-90.00533	53.78027	9.0	Big Trout
+lake	-94.47760	53.85254	9.0	Island
+lake	-70.62443	52.82996	9.0	Naococane
+lake	-104.97951	55.10383	9.0	Ronge
+lake	-71.36546	43.63120	9.0	Winnipesaukee
+lake	-79.34077	44.45620	9.0	Simcoe
+lake	-94.37749	54.62939	9.0	Gods
+lake	91.16231	35.58442	9.0	Hoh Xil Hu
+lake	47.01115	30.79138	9.0	Hammar
+lake	-118.77023	43.32380	9.0	Malheur
+lake	-158.91875	59.24893	9.0	Tikchik
+lake	93.43407	49.14871	9.0	Khyargas Nuur
+lake	42.42066	11.65837	9.0	Assal
+lake	-93.11456	48.64226	9.0	Rainy
+lake	-123.91093	55.95728	9.0	Williston
+lake	-96.17135	56.19236	9.0	Split
+lake	-107.10724	47.70645	9.0	Fort Peck
+lake	-102.32399	47.82100	9.0	Sakakawea
+lake	-132.48323	60.01794	9.0	Teslin
+lake	-118.12240	49.55222	9.0	Arrow Lakes
+lake	-116.41693	48.12664	9.0	Pend Oreille
+lake	-120.42355	48.11335	9.0	Chelan
+lake	-105.55188	59.11309	9.0	Black
+lake	-146.62611	62.38696	9.0	Louise
+lake	-95.03154	47.97925	9.0	Red
+lake	-97.98965	62.69866	9.0	Yathkyed
+lake	-71.15473	65.00068	9.0	Amadjuak
+lake	-101.19979	29.55264	9.0	Amistad
+lake	-76.61480	47.37122	9.0	Cabonga
+lake	-103.04260	20.21545	9.0	Chapala
+lake	-86.35867	12.32200	9.0	Managua
+lake	-54.40401	-24.76714	9.0	Itaipu
+lake	-79.88366	9.16323	9.0	Gatun
+lake	27.59463	-17.21841	9.0	Kariba
+lake	32.88777	1.47366	9.0	Kyoga
+lake	39.42167	59.68618	9.0	Kubenskoe
+lake	9.32781	47.64773	9.0	Constance
+lake	35.58502	32.81863	9.0	Sea of Galilee
+lake	128.69553	-16.43203	9.0	Argyle
+lake	97.70341	34.94270	9.0	Ngoring
+lake	97.24800	34.92329	9.0	Gyaring
+lake	72.98530	41.78867	9.0	Toktogul
+lake	81.22333	30.73689	9.0	Rakshastal
+lake	81.47176	30.67959	9.0	Manasarovar
+lake	0.06744	7.73074	9.0	Volta
+lake	58.52331	45.19715	9.0	South Aral Sea
+lake	60.65516	46.42038	9.0	North Aral Sea
+lake	59.72182	46.16639	9.0	Barsakelmes
+lake	73.93964	45.86892	9.0	Balkhash
+lake	29.47123	-6.06323	9.0	Tanganyika
+lake	-53.23312	-32.87925	9.0	Lagoa Mirim
+lake	-98.82019	50.97024	9.0	Manitoba
+lake	-99.92190	52.37932	9.0	Winnipegosis
+lake	-68.31269	51.29363	9.0	Manicouagan
+lake	34.84220	45.76414	9.0	Syvash
+lake	29.53586	62.32217	9.0	Saimaa
+lake	-98.44450	57.15828	9.0	Southern Indian
+lake	169.89567	-44.13179	9.0	Ōhau
+lake	103.12532	54.75073	9.0	Bratsk
+lake	-99.29625	26.81401	9.0	Falcon International
+lake	-68.78394	53.72693	9.0	Bermen
+lake	-69.87945	54.53833	9.0	Caniapiscau
+lake	-122.27582	40.79661	9.0	Shasta
+lake	-50.99435	-20.09473	9.0	Engineer Souza Dias Dam
+lake	32.19432	67.47222	9.0	Imandra
+lake	-87.16891	34.72375	9.0	Wheeler
+lake	-77.11094	47.48242	9.0	Dozois
+lake	137.30420	-28.49351	9.0	Eyre North

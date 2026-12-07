@@ -1,0 +1,409 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>EarthGIS_Usa</defName>
+    <label>United States</label>
+    <fixedName>United States</fixedName>
+    <description>United States as a fictional OurWorld faction. Starting standings are assigned by the world seed.</description>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>0</settlementGenerationWeight>
+    <colorSpectrum Inherit="False">
+      <li>(0.27,0.53,0.88)</li>
+    </colorSpectrum>
+    <factionIconPath>World/WorldObjects/Expanding/Town</factionIconPath>
+    <settlementTexturePath>World/WorldObjects/Expanding/Town</settlementTexturePath>
+  </FactionDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>EarthGIS_Canada</defName>
+    <label>Canada</label>
+    <fixedName>Canada</fixedName>
+    <description>Canada as a fictional OurWorld faction. Starting standings are assigned by the world seed.</description>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>0</settlementGenerationWeight>
+    <colorSpectrum Inherit="False">
+      <li>(0.79,0.31,0.34)</li>
+    </colorSpectrum>
+    <factionIconPath>World/WorldObjects/Expanding/TownRough</factionIconPath>
+    <settlementTexturePath>World/WorldObjects/Expanding/TownRough</settlementTexturePath>
+  </FactionDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>EarthGIS_CentralAmerica</defName>
+    <label>Mexico, Central America &amp; Caribbean</label>
+    <fixedName>Mexico, Central America &amp; Caribbean</fixedName>
+    <description>Mexico, Central America &amp; Caribbean as a fictional OurWorld faction. Starting standings are assigned by the world seed.</description>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>0</settlementGenerationWeight>
+    <colorSpectrum Inherit="False">
+      <li>(0.21,0.68,0.56)</li>
+    </colorSpectrum>
+    <factionIconPath>World/WorldObjects/Expanding/Village</factionIconPath>
+    <settlementTexturePath>World/WorldObjects/Expanding/Village</settlementTexturePath>
+  </FactionDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>EarthGIS_SouthAmerica</defName>
+    <label>South American Nations</label>
+    <fixedName>South American Nations</fixedName>
+    <description>South American Nations as a fictional OurWorld faction. Starting standings are assigned by the world seed.</description>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>0</settlementGenerationWeight>
+    <colorSpectrum Inherit="False">
+      <li>(0.78,0.60,0.22)</li>
+    </colorSpectrum>
+    <factionIconPath>World/WorldObjects/Expanding/VillageRough</factionIconPath>
+    <settlementTexturePath>World/WorldObjects/Expanding/VillageRough</settlementTexturePath>
+  </FactionDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>EarthGIS_Eu</defName>
+    <label>European Union</label>
+    <fixedName>European Union</fixedName>
+    <description>European Union as a fictional OurWorld faction. Starting standings are assigned by the world seed.</description>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>0</settlementGenerationWeight>
+    <colorSpectrum Inherit="False">
+      <li>(0.65,0.43,0.85)</li>
+    </colorSpectrum>
+    <factionIconPath>World/WorldObjects/Expanding/VillageSavage</factionIconPath>
+    <settlementTexturePath>World/WorldObjects/Expanding/VillageSavage</settlementTexturePath>
+  </FactionDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>EarthGIS_OtherEurope</defName>
+    <label>United Kingdom &amp; Other Europe</label>
+    <fixedName>United Kingdom &amp; Other Europe</fixedName>
+    <description>United Kingdom &amp; Other Europe as a fictional OurWorld faction. Starting standings are assigned by the world seed.</description>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>0</settlementGenerationWeight>
+    <colorSpectrum Inherit="False">
+      <li>(0.27,0.53,0.88)</li>
+    </colorSpectrum>
+    <factionIconPath>World/WorldObjects/Expanding/PirateOutpost</factionIconPath>
+    <settlementTexturePath>World/WorldObjects/Expanding/PirateOutpost</settlementTexturePath>
+  </FactionDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>EarthGIS_Russia</defName>
+    <label>Russia</label>
+    <fixedName>Russia</fixedName>
+    <description>Russia as a fictional OurWorld faction. Starting standings are assigned by the world seed.</description>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>0</settlementGenerationWeight>
+    <colorSpectrum Inherit="False">
+      <li>(0.79,0.31,0.34)</li>
+    </colorSpectrum>
+    <factionIconPath>World/WorldObjects/Expanding/Town</factionIconPath>
+    <settlementTexturePath>World/WorldObjects/Expanding/Town</settlementTexturePath>
+  </FactionDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>EarthGIS_China</defName>
+    <label>China</label>
+    <fixedName>China</fixedName>
+    <description>China as a fictional OurWorld faction. Starting standings are assigned by the world seed.</description>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>0</settlementGenerationWeight>
+    <colorSpectrum Inherit="False">
+      <li>(0.21,0.68,0.56)</li>
+    </colorSpectrum>
+    <factionIconPath>World/WorldObjects/Expanding/TownRough</factionIconPath>
+    <settlementTexturePath>World/WorldObjects/Expanding/TownRough</settlementTexturePath>
+  </FactionDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>EarthGIS_SouthAsia</defName>
+    <label>South Asia</label>
+    <fixedName>South Asia</fixedName>
+    <description>South Asia as a fictional OurWorld faction. Starting standings are assigned by the world seed.</description>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>0</settlementGenerationWeight>
+    <colorSpectrum Inherit="False">
+      <li>(0.78,0.60,0.22)</li>
+    </colorSpectrum>
+    <factionIconPath>World/WorldObjects/Expanding/Village</factionIconPath>
+    <settlementTexturePath>World/WorldObjects/Expanding/Village</settlementTexturePath>
+  </FactionDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>EarthGIS_EastAsia</defName>
+    <label>East Asia</label>
+    <fixedName>East Asia</fixedName>
+    <description>East Asia as a fictional OurWorld faction. Starting standings are assigned by the world seed.</description>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>0</settlementGenerationWeight>
+    <colorSpectrum Inherit="False">
+      <li>(0.65,0.43,0.85)</li>
+    </colorSpectrum>
+    <factionIconPath>World/WorldObjects/Expanding/VillageRough</factionIconPath>
+    <settlementTexturePath>World/WorldObjects/Expanding/VillageRough</settlementTexturePath>
+  </FactionDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>EarthGIS_SoutheastAsia</defName>
+    <label>Southeast Asia</label>
+    <fixedName>Southeast Asia</fixedName>
+    <description>Southeast Asia as a fictional OurWorld faction. Starting standings are assigned by the world seed.</description>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>0</settlementGenerationWeight>
+    <colorSpectrum Inherit="False">
+      <li>(0.27,0.53,0.88)</li>
+    </colorSpectrum>
+    <factionIconPath>World/WorldObjects/Expanding/VillageSavage</factionIconPath>
+    <settlementTexturePath>World/WorldObjects/Expanding/VillageSavage</settlementTexturePath>
+  </FactionDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>EarthGIS_WestAsia</defName>
+    <label>West &amp; Central Asia</label>
+    <fixedName>West &amp; Central Asia</fixedName>
+    <description>West &amp; Central Asia as a fictional OurWorld faction. Starting standings are assigned by the world seed.</description>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>0</settlementGenerationWeight>
+    <colorSpectrum Inherit="False">
+      <li>(0.79,0.31,0.34)</li>
+    </colorSpectrum>
+    <factionIconPath>World/WorldObjects/Expanding/PirateOutpost</factionIconPath>
+    <settlementTexturePath>World/WorldObjects/Expanding/PirateOutpost</settlementTexturePath>
+  </FactionDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>EarthGIS_CentralAfrica</defName>
+    <label>Central African Nations</label>
+    <fixedName>Central African Nations</fixedName>
+    <description>Central African Nations as a fictional OurWorld faction. Starting standings are assigned by the world seed.</description>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>0</settlementGenerationWeight>
+    <colorSpectrum Inherit="False">
+      <li>(0.21,0.68,0.56)</li>
+    </colorSpectrum>
+    <factionIconPath>World/WorldObjects/Expanding/Town</factionIconPath>
+    <settlementTexturePath>World/WorldObjects/Expanding/Town</settlementTexturePath>
+  </FactionDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>EarthGIS_OtherAfrica</defName>
+    <label>Other African Nations</label>
+    <fixedName>Other African Nations</fixedName>
+    <description>Other African Nations as a fictional OurWorld faction. Starting standings are assigned by the world seed.</description>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>0</settlementGenerationWeight>
+    <colorSpectrum Inherit="False">
+      <li>(0.78,0.60,0.22)</li>
+    </colorSpectrum>
+    <factionIconPath>World/WorldObjects/Expanding/TownRough</factionIconPath>
+    <settlementTexturePath>World/WorldObjects/Expanding/TownRough</settlementTexturePath>
+  </FactionDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>EarthGIS_Oceania</defName>
+    <label>Oceania</label>
+    <fixedName>Oceania</fixedName>
+    <description>Oceania as a fictional OurWorld faction. Starting standings are assigned by the world seed.</description>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>0</settlementGenerationWeight>
+    <colorSpectrum Inherit="False">
+      <li>(0.65,0.43,0.85)</li>
+    </colorSpectrum>
+    <factionIconPath>World/WorldObjects/Expanding/Village</factionIconPath>
+    <settlementTexturePath>World/WorldObjects/Expanding/Village</settlementTexturePath>
+  </FactionDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>EarthGIS_Amazon</defName>
+    <label>Amazon</label>
+    <fixedName>Amazon</fixedName>
+    <description>Amazon as a fictional OurWorld faction. Starting standings are assigned by the world seed.</description>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>0</settlementGenerationWeight>
+    <colorSpectrum Inherit="False">
+      <li>(0.27,0.53,0.88)</li>
+    </colorSpectrum>
+    <factionIconPath>World/WorldObjects/Expanding/VillageRough</factionIconPath>
+    <settlementTexturePath>World/WorldObjects/Expanding/VillageRough</settlementTexturePath>
+  </FactionDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>EarthGIS_Microsoft</defName>
+    <label>Microsoft</label>
+    <fixedName>Microsoft</fixedName>
+    <description>Microsoft as a fictional OurWorld faction. Starting standings are assigned by the world seed.</description>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>0</settlementGenerationWeight>
+    <colorSpectrum Inherit="False">
+      <li>(0.79,0.31,0.34)</li>
+    </colorSpectrum>
+    <factionIconPath>World/WorldObjects/Expanding/VillageSavage</factionIconPath>
+    <settlementTexturePath>World/WorldObjects/Expanding/VillageSavage</settlementTexturePath>
+  </FactionDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>EarthGIS_SpaceX</defName>
+    <label>SpaceX</label>
+    <fixedName>SpaceX</fixedName>
+    <description>SpaceX as a fictional OurWorld faction. Starting standings are assigned by the world seed.</description>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>0</settlementGenerationWeight>
+    <colorSpectrum Inherit="False">
+      <li>(0.21,0.68,0.56)</li>
+    </colorSpectrum>
+    <factionIconPath>World/WorldObjects/Expanding/PirateOutpost</factionIconPath>
+    <settlementTexturePath>World/WorldObjects/Expanding/PirateOutpost</settlementTexturePath>
+  </FactionDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>EarthGIS_Samsung</defName>
+    <label>Samsung Group</label>
+    <fixedName>Samsung Group</fixedName>
+    <description>Samsung Group as a fictional OurWorld faction. Starting standings are assigned by the world seed.</description>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>0</settlementGenerationWeight>
+    <colorSpectrum Inherit="False">
+      <li>(0.78,0.60,0.22)</li>
+    </colorSpectrum>
+    <factionIconPath>World/WorldObjects/Expanding/Town</factionIconPath>
+    <settlementTexturePath>World/WorldObjects/Expanding/Town</settlementTexturePath>
+  </FactionDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>EarthGIS_Toyota</defName>
+    <label>Toyota Group</label>
+    <fixedName>Toyota Group</fixedName>
+    <description>Toyota Group as a fictional OurWorld faction. Starting standings are assigned by the world seed.</description>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>0</settlementGenerationWeight>
+    <colorSpectrum Inherit="False">
+      <li>(0.65,0.43,0.85)</li>
+    </colorSpectrum>
+    <factionIconPath>World/WorldObjects/Expanding/TownRough</factionIconPath>
+    <settlementTexturePath>World/WorldObjects/Expanding/TownRough</settlementTexturePath>
+  </FactionDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>EarthGIS_Tsmc</defName>
+    <label>TSMC</label>
+    <fixedName>TSMC</fixedName>
+    <description>TSMC as a fictional OurWorld faction. Starting standings are assigned by the world seed.</description>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>0</settlementGenerationWeight>
+    <colorSpectrum Inherit="False">
+      <li>(0.27,0.53,0.88)</li>
+    </colorSpectrum>
+    <factionIconPath>World/WorldObjects/Expanding/Village</factionIconPath>
+    <settlementTexturePath>World/WorldObjects/Expanding/Village</settlementTexturePath>
+  </FactionDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>EarthGIS_Dhl</defName>
+    <label>DHL Group</label>
+    <fixedName>DHL Group</fixedName>
+    <description>DHL Group as a fictional OurWorld faction. Starting standings are assigned by the world seed.</description>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>0</settlementGenerationWeight>
+    <colorSpectrum Inherit="False">
+      <li>(0.79,0.31,0.34)</li>
+    </colorSpectrum>
+    <factionIconPath>World/WorldObjects/Expanding/VillageRough</factionIconPath>
+    <settlementTexturePath>World/WorldObjects/Expanding/VillageRough</settlementTexturePath>
+  </FactionDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>EarthGIS_Siemens</defName>
+    <label>Siemens</label>
+    <fixedName>Siemens</fixedName>
+    <description>Siemens as a fictional OurWorld faction. Starting standings are assigned by the world seed.</description>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>0</settlementGenerationWeight>
+    <colorSpectrum Inherit="False">
+      <li>(0.21,0.68,0.56)</li>
+    </colorSpectrum>
+    <factionIconPath>World/WorldObjects/Expanding/VillageSavage</factionIconPath>
+    <settlementTexturePath>World/WorldObjects/Expanding/VillageSavage</settlementTexturePath>
+  </FactionDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>EarthGIS_Airbus</defName>
+    <label>Airbus</label>
+    <fixedName>Airbus</fixedName>
+    <description>Airbus as a fictional OurWorld faction. Starting standings are assigned by the world seed.</description>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>0</settlementGenerationWeight>
+    <colorSpectrum Inherit="False">
+      <li>(0.78,0.60,0.22)</li>
+    </colorSpectrum>
+    <factionIconPath>World/WorldObjects/Expanding/PirateOutpost</factionIconPath>
+    <settlementTexturePath>World/WorldObjects/Expanding/PirateOutpost</settlementTexturePath>
+  </FactionDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>EarthGIS_Tata</defName>
+    <label>Tata Group</label>
+    <fixedName>Tata Group</fixedName>
+    <description>Tata Group as a fictional OurWorld faction. Starting standings are assigned by the world seed.</description>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>0</settlementGenerationWeight>
+    <colorSpectrum Inherit="False">
+      <li>(0.65,0.43,0.85)</li>
+    </colorSpectrum>
+    <factionIconPath>World/WorldObjects/Expanding/Town</factionIconPath>
+    <settlementTexturePath>World/WorldObjects/Expanding/Town</settlementTexturePath>
+  </FactionDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>EarthGIS_Alphabet</defName>
+    <label>Alphabet</label>
+    <fixedName>Alphabet</fixedName>
+    <description>Alphabet as a fictional OurWorld faction. Starting standings are assigned by the world seed.</description>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>0</settlementGenerationWeight>
+    <colorSpectrum Inherit="False">
+      <li>(0.27,0.53,0.88)</li>
+    </colorSpectrum>
+    <factionIconPath>World/WorldObjects/Expanding/TownRough</factionIconPath>
+    <settlementTexturePath>World/WorldObjects/Expanding/TownRough</settlementTexturePath>
+  </FactionDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>EarthGIS_DpWorld</defName>
+    <label>DP World Group</label>
+    <fixedName>DP World Group</fixedName>
+    <description>DP World Group as a fictional OurWorld faction. Starting standings are assigned by the world seed.</description>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>0</settlementGenerationWeight>
+    <colorSpectrum Inherit="False">
+      <li>(0.79,0.31,0.34)</li>
+    </colorSpectrum>
+    <factionIconPath>World/WorldObjects/Expanding/Village</factionIconPath>
+    <settlementTexturePath>World/WorldObjects/Expanding/Village</settlementTexturePath>
+  </FactionDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>EarthGIS_Accor</defName>
+    <label>Accor Group</label>
+    <fixedName>Accor Group</fixedName>
+    <description>Accor Group as a fictional OurWorld faction. Starting standings are assigned by the world seed.</description>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>0</settlementGenerationWeight>
+    <colorSpectrum Inherit="False">
+      <li>(0.21,0.68,0.56)</li>
+    </colorSpectrum>
+    <factionIconPath>World/WorldObjects/Expanding/VillageRough</factionIconPath>
+    <settlementTexturePath>World/WorldObjects/Expanding/VillageRough</settlementTexturePath>
+  </FactionDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>EarthGIS_Leidos</defName>
+    <label>Leidos</label>
+    <fixedName>Leidos</fixedName>
+    <description>Leidos as a fictional OurWorld faction. Starting standings are assigned by the world seed.</description>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>0</settlementGenerationWeight>
+    <colorSpectrum Inherit="False">
+      <li>(0.78,0.60,0.22)</li>
+    </colorSpectrum>
+    <factionIconPath>World/WorldObjects/Expanding/VillageSavage</factionIconPath>
+    <settlementTexturePath>World/WorldObjects/Expanding/VillageSavage</settlementTexturePath>
+  </FactionDef>
+</Defs>
