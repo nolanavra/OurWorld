@@ -42,7 +42,7 @@ Open **Options → Mod Options → OurWorld** to download and index a region in 
 
 Use **Bookmark name** and **Save current coordinates** to store a named pin. **Saved coordinates** fills in the latitude and longitude again. Bookmarks persist across game restarts and are shared by saves in the same RimWorld profile.
 
-Downloaded packs are stored under **EarthGIS/Packs** in the RimWorld save-data folder. They appear in the GIS coverage overlay and can be used for new colony maps in existing Earth worlds. The world-road summary is applied on new world generation. Finished maps are unchanged. The downloaded extract is temporary and is removed after indexing.
+Downloaded packs are stored under **EarthGIS/Packs** in the RimWorld save-data folder. If the folder is unavailable, the Windows importer also tries **%LOCALAPPDATA%/OurWorld/Packs**. The import status reports the destination. They appear in the GIS coverage overlay and can be used for new colony maps in existing Earth worlds. The world-road summary is applied on new world generation. Finished maps are unchanged. The downloaded extract is temporary and is removed after indexing.
 
 Install Python 3.11 or later and run the following commands from the tools directory. Download the desired PBF from the [Geofabrik U.S. index](https://download.geofabrik.de/north-america/us/index.html), which lists all 50 states and D.C.
 

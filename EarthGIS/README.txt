@@ -18,6 +18,6 @@ DOWNLOAD ANOTHER AREA
 
 5. Enable Generate Earth in a new game if needed, then enter your exact coordinates in Set map coordinates. Small downloads may be away from the world tile's center, so use the pin even when the GIS coverage overlay does not highlight that tile.
 
-Finished packs are stored in EarthGIS/Packs under RimWorld's save-data folder. They work offline after indexing and can be used for new maps. Previously generated colonies keep their saved layouts. Save current coordinates in mod options to reuse a pin later.
+Finished packs normally go to EarthGIS/Packs in the RimWorld save-data folder. On Windows, if that folder cannot be written, the downloader tries %LOCALAPPDATA%/OurWorld/Packs. The import status shows the storage path or the error. They work offline after indexing and can be used for new maps. Previously generated colonies keep their saved layouts. Save current coordinates in mod options to reuse a pin later.
 
 Requires RimWorld 1.7 and Harmony. Local map data © OpenStreetMap contributors under ODbL 1.0, from Geofabrik. Each pack contains source and license details.

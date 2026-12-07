@@ -75,10 +75,29 @@ def local_bounds(lat, lon, size):
     return [f"{value:.7f}" for value in (west, south, east, north)]
 
 
+def select_data_directory(preferred, fallback):
+    failures = []
+    for directory in dict.fromkeys(path for path in (preferred, fallback) if path is not None):
+        try:
+            packs = directory / "Packs"
+            packs.mkdir(parents=True, exist_ok=True)
+            with tempfile.TemporaryDirectory(prefix="write-test-", dir=directory) as scratch:
+                probe = Path(scratch) / "probe"
+                probe.write_bytes(b"OurWorld")
+                with tempfile.TemporaryDirectory(prefix="write-test-", dir=packs) as staged:
+                    target = Path(staged) / "probe"
+                    probe.rename(target)
+            return directory
+        except OSError as error:
+            failures.append(f"{directory}: {error.strerror or error}")
+    raise OSError("No writable map storage folder. " + " | ".join(failures))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("region", choices=STATES)
     parser.add_argument("data_dir", type=Path)
+    parser.add_argument("--fallback-data-dir", type=Path)
     parser.add_argument("--snapshot", type=date.fromisoformat)
     parser.add_argument("--local", nargs=3, type=float, metavar=("LATITUDE", "LONGITUDE", "WIDTH_KM"))
     args = parser.parse_args()
@@ -90,14 +109,15 @@ def main():
         bounds = local_bounds(lat, lon, size)
     key = ",".join([args.snapshot.isoformat() if args.snapshot else "latest", *bounds])
     identity = f"download-us-{args.region}-{hashlib.sha256(key.encode()).hexdigest()[:12]}"
-    packs = args.data_dir / "Packs"
-    packs.mkdir(parents=True, exist_ok=True)
+    data_dir = select_data_directory(args.data_dir, args.fallback_data_dir)
+    print(f"Saving maps under {data_dir / 'Packs'}", flush=True)
+    packs = data_dir / "Packs"
     destination = packs / identity
     if destination.exists():
         print("This area is already indexed. Choose different bounds or a dated snapshot to import another pack.", flush=True)
         return
-    python = import_python(args.data_dir / "Importer")
-    with tempfile.TemporaryDirectory(prefix="import-", dir=args.data_dir) as scratch:
+    python = import_python(data_dir / "Importer")
+    with tempfile.TemporaryDirectory(prefix="import-", dir=data_dir) as scratch:
         scratch = Path(scratch)
         pbf = scratch / "extract.osm.pbf"
         outline = scratch / "coverage.poly"
@@ -110,7 +130,7 @@ def main():
             command.extend(["--bounds", *bounds])
         subprocess.run(command, check=True)
         (scratch / "pack").rename(destination)
-    print("Pack installed. GIS coverage and new colony maps can use it immediately.", flush=True)
+    print(f"Pack installed in {destination}", flush=True)
 
 
 if __name__ == "__main__":

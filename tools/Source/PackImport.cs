@@ -15,6 +15,15 @@ namespace EarthGIS
     internal sealed class PackImport
     {
         internal static string DataDirectory => Path.Combine(GenFilePaths.SaveDataFolderPath, "EarthGIS");
+        internal static string FallbackDirectory
+        {
+            get
+            {
+                string local = Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData);
+                return string.IsNullOrWhiteSpace(local) ? null : Path.Combine(local, "OurWorld");
+            }
+        }
+
         internal static string ToolsDirectory => Path.Combine(EarthMod.Root, "Tools");
 
         private static PackImport current;
@@ -38,18 +47,19 @@ namespace EarthGIS
             if (Busy) return;
             string data = DataDirectory;
             string script = Path.Combine(ToolsDirectory, "fetch_pack.py");
+            string fallback = FallbackDirectory;
             var job = new PackImport();
             current = job;
             job.Message("Starting the GIS importer…");
-            job.task = Task.Run(() => job.Run(script, data, region, snapshot, local));
+            job.task = Task.Run(() => job.Run(script, data, fallback, region, snapshot, local));
         }
 
         internal static void ApplyCompleted()
         {
             if (current == null || !current.task.IsCompleted || current.reported) return;
             current.reported = true;
-            if (current.task.Result && EarthMod.State is { Enabled: true } state)
-                state.RefreshPacks();
+            if (!current.task.Result) Log.Warning("[OurWorld] GIS download failed. " + Status);
+            else if (EarthMod.State is { Enabled: true } state) state.RefreshPacks();
         }
 
         private void Message(string message)
@@ -63,12 +73,13 @@ namespace EarthGIS
             }
         }
 
-        private bool Run(string script, string data, string region, string snapshot, string[] local)
+        private bool Run(string script, string data, string fallback, string region, string snapshot, string[] local)
         {
             try
             {
                 if (!File.Exists(script)) throw new FileNotFoundException("The bundled importer is missing. Reinstall OurWorld.");
                 var arguments = new List<string> { "-u", script, region, data };
+                if (fallback != null) arguments.AddRange(new[] { "--fallback-data-dir", fallback });
                 if (snapshot.Length > 0) arguments.AddRange(new[] { "--snapshot", snapshot });
                 if (local != null)
                 {
@@ -161,10 +172,11 @@ namespace EarthGIS
         {
             PackImport.ApplyCompleted();
             var listing = new Listing_Standard();
-            var menu = new Rect(0f, 0f, rect.width - 20f, local ? 710f : 455f);
+            var menu = new Rect(0f, 0f, rect.width - 20f, local ? 740f : 485f);
             Widgets.BeginScrollView(rect, ref scroll, menu);
             listing.Begin(menu);
             listing.Label("Download and index OpenStreetMap data");
+            listing.Label("Map storage is outside the Steam Workshop folder.");
             if (listing.ButtonText("Read map download guide")) OpenReadme();
             listing.Label("Downloads the U.S. region extract from Geofabrik. A local window keeps the installed pack smaller. The first import sets up GIS dependencies for Python 3.11 or newer.");
             if (listing.ButtonText(region == null ? "Choose a U.S. state or D.C." : RegionLabel(region)))

@@ -43,8 +43,9 @@ namespace EarthGIS
         internal static List<Pack> Discover()
         {
             var packs = new List<Pack>();
-            var directories = new[] { Path.Combine(Root, "Packs"), Path.Combine(PackImport.DataDirectory, "Packs") };
-            var children = directories.Where(Directory.Exists).SelectMany(Directory.EnumerateDirectories);
+            var directories = new[] { Root, PackImport.DataDirectory, PackImport.FallbackDirectory };
+            var children = directories.Where(path => path != null).Distinct(StringComparer.OrdinalIgnoreCase)
+                .SelectMany(PackFolders);
             foreach (string child in children.OrderBy(p => p, StringComparer.Ordinal))
             {
                 try { packs.Add(new Pack(child)); }
@@ -56,6 +57,17 @@ namespace EarthGIS
             return packs.OrderByDescending(p => p.Snapshot, StringComparer.Ordinal)
                 .ThenBy(p => p.Id, StringComparer.Ordinal).ThenByDescending(p => p.Schema)
                 .ThenBy(p => p.Fingerprint, StringComparer.Ordinal).ToList();
+        }
+
+        private static string[] PackFolders(string root)
+        {
+            string path = Path.Combine(root, "Packs");
+            try { return Directory.Exists(path) ? Directory.GetDirectories(path) : Array.Empty<string>(); }
+            catch (Exception error) when (DataError(error))
+            {
+                Log.Warning("[OurWorld] Cannot read map storage at " + path + ": " + error.Message);
+                return Array.Empty<string>();
+            }
         }
 
         internal static bool DataError(Exception error) =>
